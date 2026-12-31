@@ -1,8 +1,5 @@
 name: Close as a feature
-on:
-  issues:
-    types: [labeled]
-
+on: workflow_dispatch
 jobs:
   build:
     runs-on: ubuntu-latest
